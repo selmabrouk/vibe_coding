@@ -1,19 +1,21 @@
 # Session state (auto-saved — last known reality)
 
-_Updated: 2026-12-30 11:02:51_  ·  branch: `claude/zealous-clarke-6s0nhw`
+_Updated: 2026-12-30 11:09:12_  ·  branch: `claude/zealous-clarke-6s0nhw`
 
 ## Uncommitted changes
 ```
-?? .anchor/
+ M .anchor/session-state.md
 ```
 
 Diff stat:
 ```
-
+ .anchor/session-state.md | 20 ++------------------
+ 1 file changed, 2 insertions(+), 18 deletions(-)
 ```
 
 ## Recent commits
 ```
+099a295 Add anchor session-state checkpoint
 68f3461 Add files via upload
 ca873d4 Delete doc
 48eaddd Add useful links for Claude training resources
